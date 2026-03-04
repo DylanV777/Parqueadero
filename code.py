@@ -15,6 +15,9 @@ while True:
     if p >= t and entrada == "1":
         print("Parqueadero lleno, no se permiten mas ingresos")
         
+    elif p <= 0 and entrada == "2":
+        print("No hay vehiculos en el parqueadero")
+
     elif entrada == "1":
         p = p + 1
         placa = input("Ingrese la placa de su vehiculo: ")
